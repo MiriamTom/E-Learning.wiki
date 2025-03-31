@@ -4,8 +4,8 @@ Welcome to the E-Learning wiki!
 2. What is E-learning for?
 3. What problem does E-learning solve?
 4. How does E-learning accomplish its goals? **
+5. Getting started
 
-### Getting started
 ***
 
 ## What is E-learning?
