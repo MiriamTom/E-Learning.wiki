@@ -1,3 +1,12 @@
+# Database Architecture for E-Learning Platform
+## Technology Stack
+- Database Engine | PostgreSQL 15+       
+- ORM             | Prisma               
+- Schema Language | Prisma Schema        
+- Migrations      | Prisma Migrate       
+- Client          | Prisma Client        
+
+
 ## Setup Requirements
 ### Environment Variables
 ```env
@@ -167,4 +176,13 @@ export const prisma = globalThis.prisma || new PrismaClient()
 if (process.env.NODE_ENV !== 'production') globalThis.prisma = prisma
 ```
 
-
+## Performance Considerations
+Eager Loading: API routes use Prisma's to perform efficient eager loading of related data:
+```const courses = await prisma.course.findMany({
+  include: {
+    teacher: {
+      select: { id: true, firstName: true, lastName: true }
+    }
+  }
+});```
+- Selective Field Loading: Using Prisma's option to retrieve only necessary fields.
