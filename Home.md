@@ -81,20 +81,25 @@ E-Learning is a modern web platform connecting teachers and students in an inter
    cd e-learning
 
 2. **Backend Setup (Node.js/Express/Prisma)**
+```bash
 cd backend
 npm install
 
 # Configure environment variables
+```bash
 cp .env.example .env
 # Edit .env with your database credentials
 
 # Run database migrations
+```bash
 npx prisma migrate dev
 
 # Start development server
+```bash
 npm run dev
 
 3. **Frontend Setup (React)**
+```bash
 cd ../frontend
 npm install
 npm start
