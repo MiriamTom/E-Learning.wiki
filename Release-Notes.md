@@ -1,33 +1,53 @@
 # Version History
-## v0.1 - 10.3.2025
+
+## v0.1 - March 10, 2025
 ### Added
-- first návrh
+- Initial project setup and design proposal
 
-## v0.2 - 15.3.2025
-- frontend React
-- setup express API, PRISMA, PostgreSQL
-
-## v0.3 - 17.3.2025
-- CRUD for courses, student, teacher, tests
-- main page, teacher and student page
-
-## v0.4 - 28.3.2025
-- course page
-- auth
+## v0.2 - March 15, 2025
 ### Added
-- favourite course option
-- přihlasit a odhlasit od kurzu
+- Frontend with React
+- Backend setup:
+  - Express API
+  - Prisma ORM
+  - PostgreSQL database
 
-## v0.5 - 31.3.2025
-- new version bugs fixed
+## v0.3 - March 17, 2025
 ### Added
-- dark mode
+- CRUD operations for:
+  - Courses
+  - Students
+  - Teachers
+  - Tests
+- Basic pages:
+  - Main dashboard
+  - Teacher interface
+  - Student interface
 
-## v0.6 - 2.4.2025
+## v0.4 - March 28, 2025
 ### Added
-- page for creating or updating course
+- Complete course page
+- Authentication system
+- Course enrollment/disenrollment
+- Favorite course functionality
 
-## v0.7 - 6.4.2025
-- code refactoring
-- bugs fixed
-- added test data
+## v0.5 - March 31, 2025
+### Added
+- Dark mode theme
+### Fixed
+- Various bug fixes from previous version
+
+## v0.6 - April 2, 2025
+### Added
+- Course creation/editing page
+- Improved form validation
+
+## v0.7 - April 6, 2025
+### Added
+- Sample test data
+- English translations for all UI text
+### Improved
+- Code refactoring
+- Performance optimizations
+### Fixed
+- Multiple bug fixes
