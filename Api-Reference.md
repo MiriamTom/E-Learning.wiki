@@ -932,6 +932,3 @@ This page provides a reference for the API endpoints available in the E-Learning
     *   `400 Bad Request`: If no file is received. `{ "error": "No file received" }`
     *   `500 Internal Server Error`: `{ "error": "Error uploading video" }`
 
----
-
-*Note: This reference is based on the available code. Authentication/Authorization requirements for each endpoint (beyond basic login/register) are inferred and might need verification.*
