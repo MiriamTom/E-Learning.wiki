@@ -1,1 +1,0 @@
-The Stripe API allows developers to integrate Stripe's payment functionalities into their applications.
