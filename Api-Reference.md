@@ -1,17 +1,3 @@
-MistiisP: chci do githubu přidat wiki page "express node.js". řekni mi co bych do ní mohla napsat v angličtině a zda název odpovída.
-
-GitHub: Jasně, zde je několik návrhů na obsah pro vaši wiki stránku a zpětná vazba k názvu.
-
-**Feedback on the Title:**
-
-The title "express node.js" is descriptive, but a more standard and slightly cleaner title might be simply **"Express.js"** or perhaps **"Using Express.js in [Project Name]"** if the wiki is specific to a particular project. Using just "Express.js" is common as Express is the framework's name, and it's implicitly understood to run on Node.js.
-
-**Content Suggestions (in English):**
-
-Here are some sections you could include in your "Express.js" wiki page:
-
----
-
 **1. Introduction / Overview**
 
 *   **What is Express.js?** A brief explanation of Express.js as a minimal and flexible Node.js web application framework.
