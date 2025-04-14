@@ -60,16 +60,8 @@ app.listen(port, () => {
 
 ---
 
-You can pick and choose the sections most relevant to your project's use of Express.js. Good luck with your wiki page!
 
-MistiisP: tak teď v kontextu projektu a kódu mi napiš text v angličtině, který přidam na wiki github page s název "Express.js"
 
-GitHub Copilot: Enable Gemini 2.5 Pro (Preview) for all clients
-Enable access to the latest Gemini 2.5 Pro model from Google. [Learn more about how GitHub Copilot serves Gemini 2.5 Pro](https://docs.github.com/en/copilot/using-github-copilot/ai-models/choosing-the-right-ai-model-for-your-task#gemini-25-pro).
-
-MistiisP: @GitHubCopilot Enable: "Enable Gemini 2.5 Pro (Preview) for all clients"
-
-GitHub Copilot: Okay, here is a template for your "Express.js" GitHub wiki page, written in English. You'll need to fill in the project-specific details where indicated (like paths or specific middleware names).
 
 ---
 
@@ -472,14 +464,14 @@ This document provides a guide on how to use the E-Learning Platform based on di
 
 ### 3.4. Viewing Statistics
 
-*   Teachers can view statistics for courses they own on the course detail page ([`src/app/courses/[id]/page.tsx`](d:\Users\simon\Plocha\VSPI\E-Learning-main (2)\E-Learning-main\src\app\courses\[id]\page.tsx)) using the [`<TeacherStatistics>`](d:\Users\simon\Plocha\VSPI\E-Learning-main (2)\E-Learning-main\src\components\Statistics\TeacherStatistics.tsx) component.
+*   Teachers can view statistics for courses they own on the course detail page 
 
 ## 4. Administrator Role (`admin`)
 
 *(Functionality for the admin role is less defined in the provided code snippets but inferred from standard practices and the README)*
 
 *   **User Management:** Admins likely have the ability to view all users and potentially manage their roles (e.g., approve teacher requests, although the approval mechanism isn't explicitly shown).
-*   **Course Oversight:** Admins might be able to view, edit, or delete any course on the platform, overriding teacher ownership if necessary. The course management UI ([`src/components/Course/Management/index.tsx`](d:\Users\simon\Plocha\VSPI\E-Learning-main (2)\E-Learning-main\src\components\Course\Management\index.tsx)) includes a toggle to "Show All Courses", which might be intended for admin use.
+*   **Course Oversight:** Admins might be able to view, edit, or delete any course on the platform, overriding teacher ownership if necessary. The course management UI ([`src/components/Course/Management/index.tsx`] includes a toggle to "Show All Courses", which might be intended for admin use.
 *   **Platform Configuration:** May have access to settings not available to other roles.
 
 ---
@@ -528,7 +520,7 @@ This page provides a reference for the API endpoints available in the E-Learning
 
 ### `POST /api/login` (Deprecated - Handled by NextAuth)
 
-*   **Description:** *This route appears to exist ([`src/app/api/login/route.ts`](d:\Users\simon\Plocha\VSPI\E-Learning-main (2)\E-Learning-main\src\app\api\login\route.ts)) but authentication is primarily handled by NextAuth via `POST /api/auth/callback/credentials`.* It attempts to log in a user.
+*   **Description:** *This route appears to exist ([`src/app/api/login/route.ts`] but authentication is primarily handled by NextAuth via `POST /api/auth/callback/credentials`.* It attempts to log in a user.
 *   **Request Body:**
     ```json
     {
@@ -549,7 +541,7 @@ This page provides a reference for the API endpoints available in the E-Learning
 
 ### `GET /api/auth/[...nextauth]` & `POST /api/auth/[...nextauth]`
 
-*   **Description:** Handled by the `next-auth` library for various authentication flows (session management, credential validation, etc.). See [NextAuth.js documentation](https://next-auth.js.org/) for details. The authorize logic is in [`src/app/api/auth/[...nextauth]/route.ts`](d:\Users\simon\Plocha\VSPI\E-Learning-main (2)\E-Learning-main\src\app\api\auth\[...nextauth]\route.ts).
+*   **Description:** Handled by the `next-auth` library for various authentication flows (session management, credential validation, etc.). See [NextAuth.js documentation](https://next-auth.js.org/) for details. The authorize logic is in [`src/app/api/auth/[...nextauth]/route.ts`]
 
 ## Courses
 
